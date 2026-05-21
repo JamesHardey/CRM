@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Cuttoshape Studio",
+    "slug": "cuttoshapestudio",
+    "scheme": "cuttoshapestudio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/cuttoshape.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/cuttoshape.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cuttoshapestudio.app"
+    },
+    "android": {
+      "package": "com.cuttoshapestudio.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/cuttoshape.png",
+        "backgroundImage": "./assets/cuttoshape.png",
+        "monochromeImage": "./assets/cuttoshape.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/cuttoshape.png"
+    },
+    "plugins": [
+      "expo-router",
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      "expo-notifications",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "89d33601-2509-41f4-a1f2-96076a87708f"
+      }
+    }
+  }
+}
